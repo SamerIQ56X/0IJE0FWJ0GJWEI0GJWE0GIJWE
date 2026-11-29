@@ -167,12 +167,12 @@
       "status": "not_ready",
       "note": ""
     },
-    "غرناطة \/ 1": {
+    "غرناطة / 1": {
       "status": "custom",
       "note": "",
       "customLabel": "يحتاج اضافة العاملين"
     },
-    "رحاب \/ منزل السيد عبدالله نهاد": {
+    "رحاب / منزل السيد عبدالله نهاد": {
       "status": "not_ready",
       "note": ""
     },
@@ -195,6 +195,11 @@
       "status": "completed",
       "note": "",
       "customLabel": ""
+    },
+    "مطعم بركات أم البنين": {
+      "status": "custom",
+      "note": "",
+      "customLabel": "تم تقديم زيارة تفتيشيه"
     }
   }
 }
