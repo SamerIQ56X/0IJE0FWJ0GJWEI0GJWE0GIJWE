@@ -1,11 +1,6 @@
 {
   "version": 1,
   "accounts": {
-    "1": {
-      "status": "completed",
-      "note": "ضفنا العامل اللبناني بوقتها بس",
-      "customLabel": ""
-    },
     "صالون حلاقة كريستينا": {
       "status": "completed",
       "note": "",
@@ -205,6 +200,11 @@
       "status": "custom",
       "note": "",
       "customLabel": "تم تقديم زيارة تفتيشيه"
+    },
+    "قمة البهجة لادارة المطاعم والوكالات التجارية محدودة المسؤولية": {
+      "status": "completed",
+      "note": "ضفنا العامل اللبناني بوقتها بس",
+      "customLabel": ""
     }
   }
 }
