@@ -208,9 +208,9 @@
       "customLabel": ""
     },
     "حلاقة مسك بيوتي للسيدات": {
-      "status": "not_ready",
+      "status": "custom",
       "note": "",
-      "customLabel": ""
+      "customLabel": "قيد تدقيق فتح الحساب"
     }
   }
 }
