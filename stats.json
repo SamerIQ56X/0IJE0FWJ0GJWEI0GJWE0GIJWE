@@ -70,8 +70,9 @@
       "customLabel": ""
     },
     "سفن 7 دي": {
-      "status": "completed",
-      "note": ""
+      "status": "monthly_payment_due",
+      "note": "",
+      "customLabel": ""
     },
     "شركة إنجاز بغداد للتجارة العامة": {
       "status": "completed",
