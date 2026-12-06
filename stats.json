@@ -31,9 +31,9 @@
       "customLabel": ""
     },
     "ثانوية حي الحسين الأهلية للبنين": {
-      "status": "monthly_payment_due",
+      "status": "custom",
       "note": "1,963,045",
-      "customLabel": ""
+      "customLabel": "مغيرين كلمة السر"
     },
     "محل لبيع المواد الغذائية والمنزلية بالجملة أسواق الحيالي": {
       "status": "completed",
