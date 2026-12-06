@@ -154,11 +154,6 @@
       "note": "",
       "customLabel": "خطاء في سلامة الموقف \" يتطلب زياره تفتيشية\""
     },
-    "معهد ندى الصباح الاهلي لدورات التقوية": {
-      "status": "completed",
-      "note": "",
-      "customLabel": "سلامة الموقف ( تدقيق )"
-    },
     "مرطبات الرصافة": {
       "status": "not_ready",
       "note": ""
@@ -216,6 +211,11 @@
       "status": "monthly_payment_due",
       "note": "1,377,131",
       "customLabel": ""
+    },
+    "معهد ندى الصباح لدورات التقوية ( للبنين )": {
+      "status": "completed",
+      "note": "",
+      "customLabel": "سلامة الموقف ( تدقيق )"
     }
   }
 }
