@@ -2,7 +2,7 @@
   "version": 1,
   "accounts": {
     "صالون حلاقة كريستينا": {
-      "status": "completed",
+      "status": "monthly_payment_due",
       "note": "138,614",
       "customLabel": "تم الدفع"
     },
