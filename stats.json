@@ -36,8 +36,9 @@
       "customLabel": "مغيرين كلمة السر"
     },
     "محل لبيع المواد الغذائية والمنزلية بالجملة أسواق الحيالي": {
-      "status": "completed",
-      "note": ""
+      "status": "monthly_payment_due",
+      "note": "",
+      "customLabel": ""
     },
     "مكتب التلفزيون الإيراني": {
       "status": "completed",
