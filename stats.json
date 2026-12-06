@@ -193,9 +193,9 @@
       "customLabel": ""
     },
     "مطعم بركات أم البنين": {
-      "status": "completed",
+      "status": "custom",
       "note": "",
-      "customLabel": "تم تقديم زيارة تفتيشيه"
+      "customLabel": "يحتاج اضافة العاملين"
     },
     "قمة البهجة لادارة المطاعم والوكالات التجارية محدودة المسؤولية": {
       "status": "completed",
