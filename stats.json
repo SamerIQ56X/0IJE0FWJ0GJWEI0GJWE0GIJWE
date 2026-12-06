@@ -202,11 +202,6 @@
       "note": "",
       "customLabel": "قيد تدقيق فتح الحساب"
     },
-    "تجميل": {
-      "status": "not_ready",
-      "note": "",
-      "customLabel": ""
-    },
     "متوسطة ندى الصباح الاهلية ( للبنات )": {
       "status": "monthly_payment_due",
       "note": "1,377,131",
@@ -216,6 +211,11 @@
       "status": "completed",
       "note": "",
       "customLabel": "سلامة الموقف ( تدقيق )"
+    },
+    "مركز جوهرة الشام الطبي الصحي الخيري": {
+      "status": "not_ready",
+      "note": "",
+      "customLabel": ""
     }
   }
 }
