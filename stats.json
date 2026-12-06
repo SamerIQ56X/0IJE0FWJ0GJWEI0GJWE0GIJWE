@@ -41,8 +41,9 @@
       "customLabel": ""
     },
     "مكتب التلفزيون الإيراني": {
-      "status": "completed",
-      "note": ""
+      "status": "monthly_payment_due",
+      "note": "",
+      "customLabel": ""
     },
     "عطاء الربيع": {
       "status": "completed",
