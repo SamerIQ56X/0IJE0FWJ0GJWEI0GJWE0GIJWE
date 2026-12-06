@@ -79,11 +79,6 @@
       "note": "232,799",
       "customLabel": ""
     },
-    "متوسطة الندى": {
-      "status": "monthly_payment_due",
-      "note": "1,377,131",
-      "customLabel": ""
-    },
     "شركة القانع للكونكريت": {
       "status": "completed",
       "note": "73,000",
@@ -215,6 +210,11 @@
     "تجميل": {
       "status": "not_ready",
       "note": "",
+      "customLabel": ""
+    },
+    "متوسطة ندى الصباح الاهلية ( للبنات )": {
+      "status": "monthly_payment_due",
+      "note": "1,377,131",
       "customLabel": ""
     }
   }
