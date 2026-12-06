@@ -26,8 +26,9 @@
       "customLabel": ""
     },
     "المركز اللبناني الحديث الصحي الأولي": {
-      "status": "completed",
-      "note": ""
+      "status": "monthly_payment_due",
+      "note": "",
+      "customLabel": ""
     },
     "ثانوية حي الحسين الأهلية للبنين": {
       "status": "monthly_payment_due",
